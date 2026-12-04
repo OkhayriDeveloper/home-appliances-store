@@ -1,0 +1,326 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #2b2d42;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* استایل بخش هدر صفحه دسته‌بندی */
+.page-header {
+    padding: 30px 0;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 40px;
+}
+
+.breadcrumb {
+    font-size: 0.85rem;
+    color: #718096;
+    margin-bottom: 10px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #ff4d4d;
+}
+
+.page-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.page-subtitle {
+    font-size: 0.9rem;
+    color: #718096;
+}
+
+/* استایل شبکه گرید محصولات (چیدمان ۴ ستونه در دسکتاپ) */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding-bottom: 60px;
+}
+
+/* استایل کارت‌های محصول */
+.product-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    border: 1px solid #eef0f2;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* استایل برچسب‌های رنگی */
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #ffffff;
+    z-index: 2;
+}
+
+.badge.discount { background-color: #ff4d4d; }
+.badge.info { background-color: #3182ce; }
+
+/* باکس تصویر محصول */
+.product-img-box {
+    width: 100%;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.product-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+/* اطلاعات محصول */
+.product-details {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.brand {
+    font-size: 0.8rem;
+    color: #a0aec0;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.title {
+    font-size: 0.95rem;
+    color: #2b2d42;
+    line-height: 1.6;
+    height: 45px; /* تنظیم تراز برای عناوین دو خطی */
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+/* بخش قیمت */
+.price-box {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 42px;
+}
+
+
+
+.current-price {
+    font-size: 1.05rem;
+    color: #1a202c;
+    font-weight: bold;
+}
+
+/* دکمه خرید */
+.buy-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #f8f9fa;
+    border: 1px solid #e2e8f0;
+    color: #4a5568;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.product-card:hover .buy-btn {
+    background-color: #ff4d4d;
+    border-color: #ff4d4d;
+    color: #ffffff;
+}
+
+.buy-btn:hover {
+    background-color: #e03e3e !important;
+}
+
+
+/* =========================
+   قوانین واکنش‌گرایی
+========================= */
+
+/* جلوگیری از اسکرول افقی */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.container,
+.products-grid,
+.product-card {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* تبلت و نمایشگرهای متوسط */
+@media (max-width: 992px) {
+    .container {
+        width: 94%;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .product-card {
+        padding: 17px;
+    }
+
+    .product-img-box {
+        height: 165px;
+    }
+}
+
+/* موبایل */
+@media (max-width: 576px) {
+    .container {
+        width: 94%;
+    }
+
+    .page-header {
+        padding: 22px 0;
+        margin-bottom: 25px;
+    }
+
+    .page-title {
+        font-size: 1.35rem;
+        line-height: 1.8;
+    }
+
+    .page-subtitle {
+        font-size: 0.82rem;
+        line-height: 1.9;
+    }
+
+    .breadcrumb {
+        font-size: 0.78rem;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding-bottom: 35px;
+    }
+
+    .product-card {
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .badge {
+        top: 9px;
+        right: 9px;
+        padding: 4px 7px;
+        font-size: 0.65rem;
+    }
+
+    .product-img-box {
+        height: 125px;
+        margin-bottom: 10px;
+    }
+
+    .brand {
+        font-size: 0.72rem;
+    }
+
+    .title {
+        height: auto;
+        min-height: 58px;
+        font-size: 0.8rem;
+        line-height: 1.8;
+        margin-bottom: 10px;
+        overflow-wrap: break-word;
+    }
+
+    .price-box {
+        min-height: 45px;
+        margin-bottom: 10px;
+    }
+
+    .current-price {
+        font-size: 0.82rem;
+        overflow-wrap: anywhere;
+    }
+
+    .buy-btn {
+        padding: 10px 5px;
+        font-size: 0.75rem;
+        border-radius: 7px;
+    }
+}
+
+/* موبایل‌های کوچک */
+@media (max-width: 360px) {
+    .products-grid {
+        gap: 9px;
+    }
+
+    .product-card {
+        padding: 9px;
+    }
+
+    .product-img-box {
+        height: 105px;
+    }
+
+    .badge {
+        font-size: 0.58rem;
+        padding: 4px 6px;
+    }
+
+    .title {
+        font-size: 0.75rem;
+        min-height: 54px;
+    }
+
+    .current-price {
+        font-size: 0.75rem;
+    }
+
+    .buy-btn {
+        font-size: 0.68rem;
+    }
+}

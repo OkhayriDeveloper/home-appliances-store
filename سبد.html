@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سبد خرید | لوازم خانگی مدرن</title>
+    <link rel="stylesheet" href="سبد.css">
+</head>
+<body>
+
+    <main class="cart-page">
+        <div class="container">
+            
+            <div class="cart-header">
+                <h1>سبد خرید شما</h1>
+                <span class="cart-count" id="cart-count">۰ آیتم</span>
+            </div>
+
+            <div class="cart-wrapper">
+                
+               <div class="cart-items" id="cart-items">
+                 <!-- محصولات سبد خرید توسط JavaScript نمایش داده می‌شوند -->
+              </div>
+
+                <div class="cart-summary">
+                    <h2>خلاصه فاکتور</h2>
+
+                    <div class="summary-row">
+                        <span>قیمت کالاها (<span id="summary-count">۰</span> مورد)</span>
+                        <span id="summary-subtotal">۰ تومان</span>
+                    </div>
+
+                    <div class="summary-row discount">
+                        <span>تخفیف کالاها</span>
+                        <span id="summary-discount">۰ تومان</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>هزینه ارسال</span>
+                        <span class="free-shipping">رایگان</span>
+                    </div>
+
+                    <hr class="summary-divider">
+
+                    <div class="summary-row total-price">
+                        <span>مبلغ قابل پرداخت</span>
+                        <span id="summary-total">۰ تومان</span>
+                    </div>
+
+                    <div class="coupon-box">
+                    <input
+                        type="text"
+                        id="coupon-input"
+                        placeholder="کد تخفیف دارید؟"
+                        autocomplete="off"
+                    >
+                                    
+                    <button class="coupon-btn" id="coupon-btn">
+                        اعمال
+                    </button>
+                </div>
+                
+                <p id="coupon-message" class="coupon-message"></p>
+
+                    <button class="checkout-btn">ادامه فرآیند خرید</button>
+
+                    <a href="index.html" class="continue-shopping">
+                        ← بازگشت به فروشگاه
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </main>
+<script src="js/cart.js" defer></script>
+</body>
+</html>

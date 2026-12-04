@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود و ثبت‌نام | لوازم خانگی مدرن</title>
+    <link rel="stylesheet" href="ورود.css">
+</head>
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-logo-area">
+            <img src="/logo2/logo2.png" alt="لوگو فروشگاه" class="auth-logo">
+        </div>
+
+        <div class="auth-toggle">
+            <button type="button" id="toggle-login" class="active">ورود</button>
+            <button type="button" id="toggle-register">ثبت‌نام</button>
+        </div>
+
+        <!-- فرم ورود -->
+        <form id="login-form" class="auth-form active">
+            <h2>خوش آمدید</h2>
+            <p class="form-subtitle">جهت ورود به حساب کاربری اطلاعات زیر را وارد کنید</p>
+
+            <div class="input-group">
+                <label for="login-email">شماره موبایل</label>
+                <input
+                    type="tel"
+                    id="login-email"
+                    placeholder="مثال: 09123456789"
+                    autocomplete="username"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="login-password">رمز عبور</label>
+                <input
+                    type="password"
+                    id="login-password"
+                    placeholder="رمز عبور خود را وارد کنید"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <div class="form-actions">
+                <label class="remember-me">
+                    <input type="checkbox" id="remember-me">
+                    مرا به خاطر بسپار
+                </label>
+                <a href="#" class="forgot-pass">رمز عبور را فراموش کرده‌اید؟</a>
+            </div>
+
+            <p id="login-message" class="auth-message" aria-live="polite"></p>
+
+            <button type="submit" class="auth-btn">ورود به سایت</button>
+        </form>
+
+        <!-- فرم ثبت‌نام -->
+        <form id="register-form" class="auth-form">
+            <h2>ساخت حساب کاربری</h2>
+            <p class="form-subtitle">برای بهره‌مندی از خدمات فروشگاه، ثبت‌نام کنید</p>
+
+            <div class="input-group">
+                <label for="reg-name">نام و نام خانوادگی</label>
+                <input
+                    type="text"
+                    id="reg-name"
+                    placeholder="مثال: علی رضایی"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="reg-phone">شماره موبایل</label>
+                <input
+                    type="tel"
+                    id="reg-phone"
+                    placeholder="۰۹۱۲۳۴۵۶۷۸۹"
+                    autocomplete="tel"
+                    required
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="reg-password">رمز عبور</label>
+                <input
+                    type="password"
+                    id="reg-password"
+                    placeholder="حداقل ۸ کاراکتر"
+                    minlength="8"
+                    autocomplete="new-password"
+                    required
+                >
+            </div>
+
+            <p id="register-message" class="auth-message" aria-live="polite"></p>
+
+            <button type="submit" class="auth-btn">عضویت در سایت</button>
+        </form>
+
+    </div>
+
+    <script>
+        const toggleLogin = document.getElementById('toggle-login');
+        const toggleRegister = document.getElementById('toggle-register');
+        const loginForm = document.getElementById('login-form');
+        const registerForm = document.getElementById('register-form');
+
+        toggleRegister.addEventListener('click', () => {
+            toggleLogin.classList.remove('active');
+            toggleRegister.classList.add('active');
+            loginForm.classList.remove('active');
+            registerForm.classList.add('active');
+        });
+
+        toggleLogin.addEventListener('click', () => {
+            toggleRegister.classList.remove('active');
+            toggleLogin.classList.add('active');
+            registerForm.classList.remove('active');
+            loginForm.classList.add('active');
+        });
+    </script>
+
+    <script src="js/auth.js" defer></script>
+</body>
+</html>

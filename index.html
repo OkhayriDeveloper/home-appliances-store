@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه اینترنتی لوازم خانگی</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <section class="hero-section">
+    <div class="top-gif-bar">
+        <img src="/gif/123.gif" alt="افکت متحرک" class="gif-line">
+    </div>
+
+    <header class="main-header">
+        <div class="header-container">
+<!-- بخش لوگو  -->
+            <div class="logo-area">
+                <a href="#">
+                    <img src="/logo1/logo1.png" alt="لوگو فروشگاه" class="site-logo">
+                    <span class="logo-text">لوازم خانگی ما</span>
+                </a>
+            </div>
+<!-- باکس جستجو  -->
+            <div class="search-area">
+                <form class="search-form" id="search-form">
+                    <input
+                        type="search"
+                        id="product-search"
+                        class="search-input"
+                        placeholder="جستجو در محصولات (یخچال، تلویزیون، پلوپز...)"
+                        autocomplete="off"
+                    >
+                
+                    <button type="submit" class="search-btn">
+                        جستجو
+                    </button>
+                </form>
+            </div>
+<!-- دکمه‌های کاربری و سبد خرید  -->
+            
+<div class="user-actions">
+    <a href="ورود.html" class="action-item user-profile" id="user-profile-link">
+        <img src="/آیکون/6.jfif" alt="" class="icon">
+        <span id="user-profile-text">ورود / ثبت‌نام</span>
+    </a>
+
+    <a href="سبد.html" class="action-item cart-btn">
+        <img src="/آیکون/basket.svg" alt="" class="icon">
+        <span class="cart-text">سبد خرید</span>
+        <span class="cart-count" id="cart-count">۰</span>
+    </a>
+</div>
+
+
+        </div>
+    </header>
+
+<!--  ۳. استایل اختصاصی بنر اصلی (Hero Banner)   -->
+    <section class="hero-banner">
+        <div class="banner-container">
+            
+            <div class="banner-content">
+                <span class="badge">جشنواره فروش ویژه پاییزه</span>
+                <h1 class="banner-title">خانه‌ای مدرن و هوشمند با بهترین برندها</h1>
+                <p class="banner-description">
+                    انواع لوازم خانگی برقی، صوتی و تصویری را با گارانتی معتبر شرکتی و ارسال سریع به سراسر کشور، با تخفیف‌های تکرارنشدنی خریداری کنید.
+                </p>
+                <div class="banner-actions">
+                    <a href="محصولات.html" class="btn btn-primary">مشاهده محصولات ویژه</a>
+                    <a href="لیست.html" class="btn btn-secondary">لیست تخفیف‌ها</a>
+                </div>
+            </div>
+
+            <div class="banner-image-area">
+                <img src="/img/8.jfif" alt="تصویر شاخص لوازم خانگی" class="hero-image">
+            </div>
+
+        </div>
+    </section>
+
+<!--  ==================== ۴. استایل بخش دسته‌بندی‌های محبوب ==================== -->
+    <section class="popular-categories">
+        <div class="categories-container">
+            
+            <div class="section-title">
+                <h2>دسته‌بندی‌های محبوب</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="categories-grid">
+                
+                <a href="یخچال.html" class="category-item">
+                    <div class="category-image">
+                        <img src="img/1.webp" alt="یخچال و فریزر">
+                    </div>
+                    <span class="category-name">یخچال و فریزر</span>
+                </a>
+
+                <a href="شستشو.html" class="category-item">
+                    <div class="category-image">
+                        <img src="/img/2.jfif" alt="شستشو و نظافت">
+                    </div>
+                    <span class="category-name">شستشو و نظافت</span>
+                </a>
+
+                <a href="صوتی.html" class="category-item">
+                    <div class="category-image">
+                        <img src="/img/3.jfif" alt="صوتی و تصویری">
+                    </div>
+                    <span class="category-name">صوتی و تصویری</span>
+                </a>
+
+                <a href="پخت.html" class="category-item">
+                    <div class="category-image">
+                        <img src="/img/4.jfif" alt="پخت و پز">
+                    </div>
+                    <span class="category-name">پخت و پز</span>
+                </a>
+
+                <a href="تهویه.html" class="category-item">
+                    <div class="category-image">
+                        <img src="/img/5.jfif" alt="سرمایش و گرمایش">
+                    </div>
+                    <span class="category-name">تهویه مطبوع</span>
+                </a>
+
+            </div>
+        </div>
+    </section>
+    <section class="latest-products">
+    <div class="products-container">
+        
+        <div class="section-title">
+            <h2>جدیدترین محصولات</h2>
+            <div class="title-line"></div>
+        </div>
+<!-- فیلتر و مرتب‌سازی محصولات -->
+<div class="products-filter">
+
+    <div class="filter-group">
+        <label for="category-filter">دسته‌بندی:</label>
+        <select id="category-filter">
+            <option value="all">همه دسته‌بندی‌ها</option>
+            <option value="refrigerator">یخچال و فریزر</option>
+            <option value="audio">صوتی و تصویری</option>
+            <option value="laundry">شستشو و نظافت</option>
+            <option value="cooking">پخت و پز</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
+        <label for="brand-filter">برند:</label>
+        <select id="brand-filter">
+            <option value="all">همه برندها</option>
+            <option value="اسنوا">اسنوا</option>
+            <option value="جی‌پلاس">جی‌پلاس</option>
+            <option value="پاکشوما">پاکشوما</option>
+            <option value="فلر">فلر</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
+        <label for="sort-filter">مرتب‌سازی:</label>
+        <select id="sort-filter">
+            <option value="default">پیش‌فرض</option>
+            <option value="price-low">ارزان‌ترین</option>
+            <option value="price-high">گران‌ترین</option>
+            <option value="name">نام محصول</option>
+        </select>
+    </div>
+
+</div>
+        <div class="products-grid">
+            
+           <div class="product-card" data-category="refrigerator">
+                <!-- <div class="product-badge">فروش ویژه</div> -->
+                <div class="product-image">
+                    <img src="/img/2.webp" alt="یخچال و فریزر ساید بای ساید">
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">اسنوا</span>
+                    <h3 class="product-title">یخچال و فریزر ساید بای ساید ۳۲ فوت</h3>
+                    <div class="product-price-row">
+    <span class="old-price">۴۸,۰۰۰,۰۰۰ تومان</span>
+    <span class="main-price">۴۵,۶۰۰,۰۰۰ تومان</span>
+    <span class="product-discount">۵٪ تخفیف</span>
+</div>
+                    <button
+    class="add-to-cart-btn"
+    data-product-id="product-1"
+    data-product-name="یخچال و فریزر ساید بای ساید ۳۲ فوت"
+    data-product-brand="اسنوا"
+    data-product-price="45600000"
+    data-original-price="48000000"
+    data-discount-percent="5"
+    data-product-image="img/2.webp">
+    افزودن به سبد خرید
+</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="audio">
+                <div class="product-image">
+                    <img src="/img/3.webp" alt="تلویزیون هوشمند 55 اینچ">
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">جی‌پلاس</span>
+                    <h3 class="product-title">تلویزیون هوشمند ال‌ای‌دی ۵۵ اینچ 4K</h3>
+                    <div class="product-price-row">
+    <span class="old-price">۲۰,۰۰۰,۰۰۰ تومان</span>
+    <span class="main-price">۱۸,۲۰۰,۰۰۰ تومان</span>
+    <span class="product-discount">۹٪ تخفیف</span>
+</div>
+                    <button
+                        class="add-to-cart-btn"
+                        data-product-id="product-2"
+                        data-product-name="تلویزیون هوشمند ال‌ای‌دی ۵۵ اینچ 4K"
+                        data-product-brand="جی‌پلاس"
+                        data-product-price="18200000"
+data-original-price="20000000"
+data-discount-percent="9"
+                        data-product-image="img/3.webp">
+                        افزودن به سبد خرید
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="laundry">
+                <!-- <div class="product-badge">۱۰٪ تخفیف</div> -->
+                <div class="product-image">
+                    <img src="/img/4.webp" alt="ماشین لباسشویی ۸ کیلویی">
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">پاکشوما</span>
+                    <h3 class="product-title">ماشین لباسشویی اتوماتیک ۸ کیلویی</h3>
+                   <div class="product-price-row">
+    <span class="old-price">۲۲,۰۰۰,۰۰۰ تومان</span>
+    <span class="main-price">۱۹,۸۰۰,۰۰۰ تومان</span>
+    <span class="product-discount">۱۰٪ تخفیف</span>
+</div>
+                    <button
+                        class="add-to-cart-btn"
+                        data-product-id="product-3"
+                        data-product-name="ماشین لباسشویی اتوماتیک ۸ کیلویی"
+                        data-product-brand="پاکشوما"
+                        data-product-price="19800000"
+data-original-price="22000000"
+data-discount-percent="10"
+                        data-product-image="img/4.webp">
+                        افزودن به سبد خرید
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="cooking">
+                <div class="product-image">
+                    <img src="/img/5.webp" alt="مایکروویو ۳۲ لیتری">
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">فلر</span>
+                    <h3 class="product-title">مایکروویو سی و دو لیتری دیجیتال</h3>
+                    <div class="product-price-row">
+    <span class="old-price">۱۰,۰۰۰,۰۰۰ تومان</span>
+    <span class="main-price">۸,۹۰۰,۰۰۰ تومان</span>
+    <span class="product-discount">۱۱٪ تخفیف</span>
+</div>
+                    <button
+                        class="add-to-cart-btn"
+                        data-product-id="product-4"
+                        data-product-name="مایکروویو سی و دو لیتری دیجیتال"
+                        data-product-brand="فلر"
+                        data-product-price="8900000"
+data-original-price="10000000"
+data-discount-percent="11"
+                        data-product-image="img/5.webp">
+                        افزودن به سبد خرید
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- فوتر سایت لوازم خانگی -->
+<footer class="footer">
+    <div class="footer-container">
+        
+        <!-- بخش درباره ما -->
+        <div class="footer-section">
+            <h3>درباره ما</h3>
+            <p>ما با بیش از 20 سال تجربه در زمینه فروش لوازم خانگی، بهترین و باکیفیت‌ترین محصولات را از برندهای معتبر جهانی به شما عزیزان ارائه می‌دهیم.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon">📘</a>
+                <a href="#" class="social-icon">📷</a>
+                <a href="#" class="social-icon">🐦</a>
+                <a href="#" class="social-icon">📺</a>
+            </div>
+        </div>
+
+        <!-- بخش دسترسی سریع -->
+        <div class="footer-section">
+            <h3>دسترسی سریع</h3>
+            <ul class="footer-links">
+                <li><a href="#">صفحه اصلی</a></li>
+                <li><a href="#">محصولات</a></li>
+                <li><a href="#">تخفیف‌ها و پیشنهادها</a></li>
+                <li><a href="#">بلاگ و مقالات</a></li>
+                <li><a href="#">تماس با ما</a></li>
+            </ul>
+        </div>
+
+        <!-- بخش دسته‌بندی محصولات -->
+        <div class="footer-section">
+            <h3>دسته‌بندی محصولات</h3>
+            <ul class="footer-links">
+                <li><a href="#">یخچال و فریزر</a></li>
+                <li><a href="#">ماشین لباسشویی</a></li>
+                <li><a href="#">اجاق گاز و فر</a></li>
+                <li><a href="#">جاروبرقی</a></li>
+                <li><a href="#">لوازم آشپزخانه</a></li>
+            </ul>
+        </div>
+
+        <!-- بخش تماس با ما -->
+        <div class="footer-section">
+            <h3>تماس با ما</h3>
+            <ul class="contact-info">
+                <li>📞 021-12345678</li>
+                <li>📱 0912-3456789</li>
+                <li>✉️ info@homeappliances.com</li>
+                <li>📍 تهران، خیابان ولیعصر، پلاک 123</li>
+            </ul>
+        </div>
+
+        <!-- بخش خبرنامه -->
+        <div class="footer-section">
+            <h3>خبرنامه</h3>
+            <p>با عضویت در خبرنامه، از آخرین تخفیف‌ها و محصولات جدید مطلع شوید.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="ایمیل خود را وارد کنید" required>
+                <button type="submit">عضویت</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2024 تمامی حقوق برای فروشگاه لوازم خانگی محفوظ است.</p>
+    </div>
+</footer>
+
+<script src="js/cart.js" defer></script>
+<script src="js/search.js" defer></script>
+<script src="js/auth-state.js" defer></script>
+</body>
+</html>

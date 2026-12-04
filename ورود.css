@@ -1,0 +1,408 @@
+
+/* =========================
+   تنظیمات عمومی
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background-color: #f1f3f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    direction: rtl;
+    overflow-x: hidden;
+}
+
+/* =========================
+   لوگو
+========================= */
+
+.auth-logo-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    min-height: 50px;
+}
+
+.auth-logo {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 60px;
+    object-fit: contain;
+}
+
+/* =========================
+   باکس اصلی
+========================= */
+
+.auth-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    min-width: 0;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    padding: 30px;
+}
+
+/* =========================
+   دکمه‌های تغییر فرم
+========================= */
+
+.auth-toggle {
+    display: flex;
+    background-color: #f8f9fa;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    gap: 5px;
+}
+
+.auth-toggle button {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    padding: 12px 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #718096;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.auth-toggle button.active {
+    background-color: #ffffff;
+    color: #ff4d4d;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================
+   فرم‌ها
+========================= */
+
+.auth-form {
+    display: none;
+    min-width: 0;
+}
+
+.auth-form.active {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.auth-form h2 {
+    font-size: 1.6rem;
+    line-height: 1.7;
+    color: #2b2d42;
+    margin-bottom: 8px;
+}
+
+.form-subtitle {
+    font-size: 0.85rem;
+    line-height: 1.9;
+    color: #a0aec0;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   فیلدهای ورودی
+========================= */
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: right;
+    min-width: 0;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    color: #4a5568;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.input-group input {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 0.95rem;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+    text-align: right;
+}
+
+.input-group input:focus {
+    border-color: #ff4d4d;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(255, 77, 77, 0.1);
+}
+
+/* =========================
+   گزینه‌های ورود
+========================= */
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #4a5568;
+    cursor: pointer;
+}
+
+.remember-me input {
+    flex-shrink: 0;
+}
+
+.forgot-pass {
+    color: #ff4d4d;
+    text-decoration: none;
+}
+
+.forgot-pass:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   دکمه اصلی
+========================= */
+
+.auth-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background-color: #2b2d42;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.auth-btn:hover {
+    background-color: #ff4d4d;
+}
+
+/* =========================
+   پیام‌های فرم
+========================= */
+
+.auth-message {
+    display: none;
+    font-size: 0.85rem;
+    line-height: 1.8;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow-wrap: break-word;
+}
+
+.auth-message.error {
+    display: block;
+    color: #dc2626;
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+}
+
+.auth-message.success {
+    display: block;
+    color: #15803d;
+    background-color: #f0fdf4;
+    border: 1px solid #bbf7d0;
+}
+
+/* =========================
+   فیلدهای دارای خطا
+========================= */
+
+.input-group input.invalid {
+    border-color: #dc2626;
+    background-color: #fffafa;
+}
+
+.input-group input.invalid:focus {
+    border-color: #dc2626;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+/* =========================
+   تبلت
+========================= */
+
+@media (max-width: 768px) {
+    body {
+        padding: 18px;
+    }
+
+    .auth-container {
+        max-width: 440px;
+        padding: 26px;
+    }
+}
+
+/* =========================
+   موبایل
+========================= */
+
+@media (max-width: 480px) {
+    body {
+        padding: 14px;
+        align-items: flex-start;
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+
+    .auth-container {
+        width: 100%;
+        max-width: 420px;
+        padding: 22px 18px;
+        border-radius: 13px;
+    }
+
+    .auth-logo-area {
+        margin-bottom: 16px;
+    }
+
+    .auth-logo {
+        max-height: 52px;
+    }
+
+    .auth-toggle {
+        margin-bottom: 24px;
+    }
+
+    .auth-toggle button {
+        padding: 11px 6px;
+        font-size: 0.92rem;
+    }
+
+    .auth-form h2 {
+        font-size: 1.35rem;
+    }
+
+    .form-subtitle {
+        font-size: 0.82rem;
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        margin-bottom: 17px;
+    }
+
+    .input-group input {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+
+    .form-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+        font-size: 0.82rem;
+    }
+
+    .auth-btn {
+        padding: 13px;
+        font-size: 0.95rem;
+    }
+}
+
+/* =========================
+   موبایل‌های کوچک
+========================= */
+
+@media (max-width: 360px) {
+    body {
+        padding: 10px;
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    .auth-container {
+        padding: 20px 14px;
+    }
+
+    .auth-form h2 {
+        font-size: 1.2rem;
+    }
+
+    .form-subtitle {
+        font-size: 0.78rem;
+    }
+
+    .input-group label {
+        font-size: 0.84rem;
+    }
+
+    .input-group input {
+        font-size: 0.85rem;
+        padding: 11px;
+    }
+
+    .auth-btn {
+        font-size: 0.9rem;
+    }
+}
+
+/* =========================
+   نمایشگرهای کوتاه
+========================= */
+
+@media (max-height: 650px) {
+    body {
+        align-items: flex-start;
+    }
+
+    .auth-container {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+}
