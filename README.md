@@ -89,7 +89,7 @@ home-appliances-store/
 
 ## 👨‍💻 توسعه‌دهنده
 
-**سجاد اخیری**
+**سجاد اوخیری**
 
 GitHub: [OkhayriDeveloper](https://github.com/OkhayriDeveloper)
 
